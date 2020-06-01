@@ -2,9 +2,11 @@ Welcome to the gatsby-doc-site wiki!
 
 The new Gatsby Docs site uses MDX to support more interactive documentation that uses JavaScript-based components. This implementation contains little to no content. You need to define the local and remote locations for your content repository using the following variables in the ENV file:
 
-* LOCAL_PROJECT_DIRECTORY
-* GITHUB_REPOSITORY
-* GITHUB_REPOSITORY_BRANCH
+* **LOCAL_PROJECT_DIRECTORY**—Use an absolute path the the local content repository.
+* **GITHUB_REPOSITORY**—Use this URL for the _Edit in Github_ link.
+* **GITHUB_REPOSITORY_BRANCH**—Use this branch for the _Edit in Github_ link.
+* **REMOTE_REPOSITORY**—Clone this repository for the Production build.
+* **REMOTE_REPOSITORY_BRANCH**—Use this branch, typically the `master` branch, for the Production build.
 
 The development build process connects to your local project directory and creates symlinks to the `data` and `markdown` files and stores them in the `src/external` directory. While it is serving the site using the symlinked files, you can continue to work in your local project directory.
 
